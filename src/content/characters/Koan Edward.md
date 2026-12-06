@@ -1,13 +1,13 @@
 ---
 name: 科恩·爱德华(Koan Edward)
-enName: 
+enName: Koan Edward
 alias: 慈父
-title: 「UOSC 第一任话事人」
+title: 「UOSC 第一任理事会主席」
 faction: uosc
 factionLabel: UOSC
 age: 72
 gender: 男
-status: 正常人类
+status: 人类 · 异能者
 avatar: ♤
 accent: '#4d9dff'
 tags:
@@ -49,8 +49,8 @@ radar:
   异能: 50
   身体素质: 44
   污染抗性: 60
-  机动: 50
-  幸运: 35
+  机动: 35
+  幸运: 53
 ---
 
 ## 异能、限制及代价
